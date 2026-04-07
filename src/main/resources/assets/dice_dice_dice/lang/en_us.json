@@ -5,5 +5,6 @@
   "item.dice_dice_dice.dice.desc": "What a weird dice!",
   "item.dice_dice_dice.dice.roll": "<Dice> You rolled a %s!",
   "item.dice_dice_dice.dice.nice_try": " Nice try!",
-  "item.dice_dice_dice.dice.get_item": " That's an one in a %s!"
+  "item.dice_dice_dice.dice.get_item": " That's an one in a %s!",
+  "item.dice_dice_dice.dice.roll_count": "Roll count§f: "
 }
